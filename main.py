@@ -12,6 +12,7 @@ class GateError(Exception):
     pass
 
 
+# revision: alarm treaty gate, output unchanged
 def ensure_ok(text):
     if not text or text.isspace():
         raise GateError("nothing to write")
